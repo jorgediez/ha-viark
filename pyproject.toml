@@ -3,7 +3,6 @@ name = "ha-viark"
 version = "1.4.0"
 description = "Home Assistant integration for Viark satellite receivers"
 license = "MIT"
-requires-python = ">=3.13"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
