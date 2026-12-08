@@ -4,6 +4,7 @@
   "categories": ["media_entertainment.tv_streaming"],
   "codeowners": ["@jorgediez"],
   "config_flow": true,
+  "connectivity": ["network"],
   "dependencies": ["frontend", "http"],
   "documentation": "https://github.com/jorgediez/ha-viark",
   "integration_type": "device",
