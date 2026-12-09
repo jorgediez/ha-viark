@@ -1,10 +1,14 @@
 # Viark Satellite Receiver — Home Assistant integration
 
+<!-- ha-marketplace:exclude-start -->
+
 [![marketplace][marketplace-badge]][marketplace-url]
 [![release][release-badge]][release-url]
 [![validate][validate-badge]][validate-url]
 [![tests][tests-badge]][tests-url]
 [![license][license-badge]](LICENSE)
+
+<!-- ha-marketplace:exclude-end -->
 
 Local control of **Viark** satellite receivers from Home Assistant, over the
 receiver's own LAN protocol. No cloud, no polling of a web UI — the receiver
@@ -58,6 +62,8 @@ Requires **Home Assistant 2025.3 or newer** — that release added
 `AddConfigEntryEntitiesCallback`, which the platforms are typed against. There are
 no external Python dependencies.
 
+<!-- ha-marketplace:exclude-start -->
+
 ### Marketplace (recommended)
 
 [![Open your Home Assistant instance and open a repository inside the Marketplace.][my-marketplace-badge]][my-marketplace-url]
@@ -78,6 +84,8 @@ The [remote card](#remote-card) comes with it; there is nothing else to install.
 Copy `custom_components/viark/` into your Home Assistant
 `config/custom_components/` directory and restart. There are no external
 dependencies. The remote card is in that folder too, in `www/`.
+
+<!-- ha-marketplace:exclude-end -->
 
 ### Configuration
 
